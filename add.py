@@ -1,6 +1,6 @@
 import sys
 
-if len(sys.argv)==3
+if len(sys.argv)==3:
     script_name=sys.argv[0]
     name=sys.argv[1]
     roll_no=sys.argv[2]
